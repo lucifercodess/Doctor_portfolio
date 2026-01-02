@@ -1,85 +1,64 @@
-# Dr. Portfolio - 3D Luxury Medical Portfolio
 
-A stunning 3D portfolio website for a BHMS doctor specializing in Ayurveda and Homeopathy treatments.
+Portfolio website for Doctor.
 
-## Features
+## Setup Environment Variables
 
-- ✨ **3D Animations** - Beautiful Three.js powered 3D background with floating particles
-- 🎨 **Luxury Design** - Premium, world-class UI with smooth animations
-- 📱 **Responsive** - Works perfectly on all devices
-- 📧 **Contact Form** - Email inquiry form using EmailJS (no backend required)
-- 🚀 **Free Hosting Ready** - Optimized for Vercel/Netlify deployment
+Before running the project, you need to set up environment variables. Copy the `env.example` file to `.env.local`:
 
-## Setup Instructions
+```bash
+cp env.example .env.local
+```
 
-### 1. Install Dependencies
+Then edit `.env.local` and update all the values with your doctor's information:
+- Doctor name and qualification
+- Contact information (phone, email, location)
+- Years of experience
+- Site title and description
+
+## How to Run Locally
+
+First, make sure you have Node.js installed on your computer. If you don't have it, download it from nodejs.org.
+
+Then open your terminal in this project folder and run:
 
 ```bash
 npm install
 ```
 
-### 2. Configure EmailJS
-
-1. Sign up for a free account at [EmailJS](https://www.emailjs.com/)
-2. Create an email service (Gmail, Outlook, etc.)
-3. Create an email template
-4. Get your Service ID, Template ID, and Public Key
-5. Update the values in `components/Contact.tsx`:
-   - `serviceId`: Your EmailJS Service ID
-   - `templateId`: Your EmailJS Template ID
-   - `publicKey`: Your EmailJS Public Key
-
-### 3. Update Contact Information
-
-Edit `components/Contact.tsx` to update:
-- Phone number
-- Email address
-- Location/Address
-
-### 4. Run Development Server
+This will install all the required packages. Once that's done, start the development server:
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to see the portfolio.
+The website will be available at http://localhost:3000. Open that in your browser to see it.
 
-## Deployment
+To stop the server, press Ctrl+C in the terminal.
 
-### Deploy to Vercel (Recommended)
+## Building for Production
 
-1. Push your code to GitHub
-2. Go to [Vercel](https://vercel.com)
-3. Import your repository
-4. Deploy (it's automatic!)
+When you're ready to deploy, build the project:
 
-### Deploy to Netlify
+```bash
+npm run build
+```
 
-1. Push your code to GitHub
-2. Go to [Netlify](https://netlify.com)
-3. Import your repository
-4. Build command: `npm run build`
-5. Publish directory: `.next`
-6. Deploy!
+This creates an optimized version of the site in the `.next` folder.
 
-## Technologies Used
+## Hosting
 
-- **Next.js 14** - React framework
-- **Three.js** - 3D graphics
-- **React Three Fiber** - React renderer for Three.js
-- **Framer Motion** - Smooth animations
-- **EmailJS** - Email service (no backend needed)
-- **Tailwind CSS** - Styling
-- **TypeScript** - Type safety
+The easiest way to host this is through Vercel. Just push your code to GitHub and connect it to Vercel - it handles everything automatically.
 
-## Customization
+For detailed hosting instructions, check the HOSTING.md file.
 
-- Update doctor's name in `components/Hero.tsx`
-- Modify conditions list in `components/Conditions.tsx`
-- Adjust colors in `tailwind.config.ts`
-- Change 3D effects in `components/Background3D.tsx`
+## What's Included
 
-## License
+- 3D animated background with floating particles
+- Responsive design that works on phones, tablets, and computers
+- Contact information section
+- Sections for about, conditions treated, and contact details
+- Smooth animations and transitions throughout
 
-MIT License - Feel free to use for your portfolio!
+## Notes
 
+All doctor information, contact details, and site metadata are configured through environment variables in `.env.local`. Update those values to customize the site for different doctors.

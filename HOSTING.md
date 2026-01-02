@@ -32,12 +32,20 @@
    - Select the `mummy-portfolio` repository
    - Click "Import"
 5. **Configure project** (usually auto-detected):
+   - **Project Name**: Change this to `drpoonam` (or whatever you want)
+     - This will make your URL: `https://drpoonam.vercel.app`
    - Framework Preset: Next.js (auto-detected)
    - Build Command: `npm run build` (auto-detected)
    - Output Directory: `.next` (auto-detected)
 6. **Click "Deploy"**
 7. **Wait 1-2 minutes** for deployment
-8. **Done!** Your site is live at: `https://mummy-portfolio.vercel.app`
+8. **Done!** Your site is live at: `https://drpoonam.vercel.app`
+
+**Note:** You can change the project name anytime after deployment:
+- Go to your project in Vercel dashboard
+- Click "Settings" → "General"
+- Change the "Project Name" field
+- Save changes
 
 ### Step 3: Custom Domain (Optional)
 

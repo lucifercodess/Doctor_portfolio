@@ -2,18 +2,19 @@
 
 import { motion } from 'framer-motion'
 import { Leaf, Droplets, Sparkles } from 'lucide-react'
+import { siteConfig } from '@/config/site'
 
 export default function About() {
   const features = [
     {
       icon: Leaf,
-      title: 'Ayurveda',
+      title: siteConfig.doctor.specialty1,
       description: 'Ancient wisdom for modern healing',
       color: 'text-green-400',
     },
     {
       icon: Droplets,
-      title: 'Homeopathy',
+      title: siteConfig.doctor.specialty2,
       description: 'Gentle, effective, natural remedies',
       color: 'text-blue-400',
     },
@@ -39,8 +40,7 @@ export default function About() {
             <span className="luxury-text">About</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            With a decade of dedicated practice, I combine the ancient wisdom of Ayurveda 
-            with the precision of Homeopathy to provide comprehensive, natural healing solutions.
+            {siteConfig.about.description}
           </p>
         </motion.div>
 

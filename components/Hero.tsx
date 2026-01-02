@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { Sparkles, Heart, Award } from 'lucide-react'
+import { siteConfig } from '@/config/site'
 
 export default function Hero() {
   return (
@@ -22,11 +23,11 @@ export default function Hero() {
           </motion.div>
           
           <h1 className="text-4xl sm:text-6xl md:text-8xl font-serif font-bold mb-6 px-2">
-            <span className="luxury-text glow-text">Dr. Poonam Dubey</span>
+            <span className="luxury-text glow-text">{siteConfig.doctor.name}</span>
           </h1>
           
           <p className="text-xl sm:text-2xl md:text-4xl text-gold-400 mb-4 font-serif px-2">
-            BHMS Doctor
+            {siteConfig.doctor.qualification}
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 mb-8">
@@ -37,7 +38,7 @@ export default function Hero() {
               className="flex items-center gap-2 text-gold-300"
             >
               <Award className="w-6 h-6" />
-              <span className="text-lg">10 Years Experience</span>
+              <span className="text-lg">{siteConfig.doctor.yearsExperience} Years Experience</span>
             </motion.div>
             <motion.div
               initial={{ scale: 0 }}
@@ -58,11 +59,11 @@ export default function Hero() {
           className="max-w-3xl mx-auto"
         >
           <p className="text-lg sm:text-xl md:text-2xl text-gray-300 leading-relaxed mb-8 px-4">
-            Specializing in <span className="text-gold-400 font-semibold">Ayurveda</span> and{' '}
-            <span className="text-gold-400 font-semibold">Homeopathy</span> treatments
+            Specializing in <span className="text-gold-400 font-semibold">{siteConfig.doctor.specialty1}</span> and{' '}
+            <span className="text-gold-400 font-semibold">{siteConfig.doctor.specialty2}</span> treatments
           </p>
           <p className="text-base sm:text-lg text-gray-400 px-4">
-            Transforming lives through natural healing and holistic wellness
+            {siteConfig.doctor.heroSubtext}
           </p>
         </motion.div>
 

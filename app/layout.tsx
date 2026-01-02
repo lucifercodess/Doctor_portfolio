@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter, Playfair_Display } from 'next/font/google'
 import './globals.css'
+import { siteConfig } from '@/config/site'
 
 const inter = Inter({ 
   subsets: ['latin'],
@@ -14,8 +15,8 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: 'Dr. Poonam Dubey - Ayurveda & Homeopathy Specialist',
-  description: 'Expert BHMS doctor with 10 years of experience in Ayurveda and Homeopathy treatments',
+  title: siteConfig.site.title,
+  description: siteConfig.site.description,
 }
 
 export default function RootLayout({

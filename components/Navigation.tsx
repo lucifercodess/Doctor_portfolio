@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
+import { siteConfig } from '@/config/site'
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -56,7 +57,7 @@ export default function Navigation() {
             whileHover={{ scale: 1.05 }}
             className="text-2xl font-serif font-bold luxury-text"
           >
-            Dr. Poonam Dubey
+            {siteConfig.doctor.name}
           </motion.div>
 
           {/* Desktop Navigation */}

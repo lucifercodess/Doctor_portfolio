@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { Heart, Flower2, Droplet, Scissors, Sparkles, Pill } from 'lucide-react'
+import { siteConfig } from '@/config/site'
 
 const conditions = [
   {
@@ -54,10 +55,10 @@ export default function Conditions() {
           className="text-center mb-16"
         >
           <h2 className="text-5xl md:text-7xl font-serif font-bold mb-6">
-            <span className="luxury-text">Conditions Treated</span>
+            <span className="luxury-text">{siteConfig.conditions.sectionTitle}</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Comprehensive care for various health concerns using time-tested natural remedies
+            {siteConfig.conditions.sectionDescription}
           </p>
         </motion.div>
 
@@ -107,7 +108,7 @@ export default function Conditions() {
               <span className="text-gold-400 font-semibold">And all gynecological problems</span>
             </p>
             <p className="text-gray-400">
-              Comprehensive women's health care through natural medicine
+              Comprehensive women&apos;s health care through natural medicine
             </p>
           </div>
         </motion.div>
